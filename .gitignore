@@ -1,0 +1,12 @@
+# Previous rectangular Go2 prototype, kept locally.
+/archive_go2_local/
+
+# Local reference models and generated development output.
+/inputs/
+build/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Earlier design files and original installation photos are retained locally.
+/Go2X_P2972/
