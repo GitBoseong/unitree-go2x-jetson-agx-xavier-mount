@@ -56,3 +56,14 @@ python src/verify_geometry.py build/go2x_agx_xavier_mount_v2_1.step
 ```
 
 Fusion 파일을 재생성하려면 `python src/generate_mount.py --fusion-job build/fusion`을 실행함. 이어서 Autodesk Fusion의 **Scripts and Add-Ins**에서 `build/fusion/export_fusion.py`를 실행함. 같은 폴더에 두 홀 그룹을 편집할 수 있는 F3D 파일을 생성함. [Fusion 내보내기 소스](src/export_fusion.py)
+
+## Go2-X 확장 설계
+
+두 설계 중 용도에 맞는 한 가지를 선택함. 각 폴더에 출력용 STL, 조립·부품별 STEP, A4 실물 크기 도면, 오프라인 3D 뷰어, 조립 설명서와 CadQuery 생성 코드를 포함함.
+
+| 설계 | 새로 출력할 부품 | 기존 마운트와의 관계 |
+|---|---|---|
+| [전방 확장형](variants/forward/) · [도면](variants/forward/docs/Go2X_Fit.pdf) | 확장 하부 마운트, 좌우 지지대, 상판 1개 | 하부 마운트를 교체함. 레일 위로 95 mm의 공간을 두고 180 × 200 mm 상판을 올림. |
+| [개방형 보관함](variants/basket/) · [도면](variants/basket/docs/Go2X_Basket_Fit.pdf) | 180 × 200 × 100 mm 보관함 1개 | 기존 V2.1 레일의 Xavier 체결 홀 4개를 사용함. 같은 홀에 Xavier를 동시에 장착할 수 없음. |
+
+위 사진은 V2.1 원본의 장착 모습임. 두 확장 설계는 실제 장착, 냉각, 적재 하중 및 보행 진동에 대한 실물 검증이 필요함. 확장 설계를 다시 생성할 때는 Python 3.12와 CadQuery 2.7.0을 별도 환경에서 사용함.

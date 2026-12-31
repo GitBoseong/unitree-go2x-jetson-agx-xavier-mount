@@ -56,3 +56,14 @@ python src/verify_geometry.py build/go2x_agx_xavier_mount_v2_1.step
 ```
 
 To rebuild the Fusion archive, run `python src/generate_mount.py --fusion-job build/fusion`. In Autodesk Fusion, open **Scripts and Add-Ins** and run `build/fusion/export_fusion.py`. The script writes an F3D with two editable hole groups to the same folder. [Fusion export script](src/export_fusion.py)
+
+## Go2-X prototypes
+
+Choose one configuration. Both include printable STL files, assembly and part STEP files, a full-scale A4 template, an offline 3D viewer and a CadQuery generator. The original V2.1 files above are unchanged.
+
+| Design | What to print | Mounting interface |
+|---|---|---|
+| [Forward platform](variants/forward/) · [Drawing](variants/forward/docs/Go2X_Fit.pdf) | Widened base, left and right supports, one deck | Provides a 180 × 200 mm platform above the Xavier rails with 95 mm clearance. Requires the new base. |
+| [Open basket](variants/basket/) · [Drawing](variants/basket/docs/Go2X_Basket_Fit.pdf) | One 180 × 200 × 100 mm basket | Uses the four Xavier mounting holes on the existing V2.1 rails. The Xavier cannot share these holes in this configuration. |
+
+The installation photos show the original mount. Both prototypes still need physical fit, cooling, payload and vibration checks. Each design directory includes a Korean assembly guide. Use a separate Python 3.12 environment with CadQuery 2.7.0 to regenerate the prototypes.

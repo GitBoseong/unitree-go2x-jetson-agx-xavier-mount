@@ -1,0 +1,4 @@
+# Preserve the exact STEP input used by the generators, including on Windows.
+*.step binary
+*.stl binary
+variants/*/docs/*.html -diff -text
